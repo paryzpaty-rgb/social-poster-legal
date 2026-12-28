@@ -1,107 +1,13 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BW Social Poster – Schedule & publish company videos</title>
-<meta name="description" content="BW Social Poster is a Windows desktop app by Best World Interplas Co., Ltd. for scheduling and publishing our own marketing videos to TikTok, Facebook, YouTube and LINE.">
-<link rel="icon" type="image/x-icon" href="favicon.ico">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<style>
-  :root { --ink:#1b1b2f; --muted:#5b5b70; --brand:#1E5AA8; --soft:#f4f6fb; --line:#e3e6ef; }
-  * { box-sizing:border-box; }
-  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); background:#fff; line-height:1.6; }
-  header { position:sticky; top:0; background:#fff; border-bottom:1px solid var(--line); z-index:5; }
-  .wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
-  nav { display:flex; align-items:center; justify-content:space-between; height:64px; }
-  .logo { display:flex; align-items:center; gap:10px; font-weight:700; font-size:18px; color:var(--ink); text-decoration:none; }
-  .logo img { width:36px; height:36px; border-radius:8px; }
-  nav ul { display:flex; gap:22px; list-style:none; margin:0; padding:0; font-size:15px; }
-  nav a { color:var(--muted); text-decoration:none; } nav a:hover { color:var(--brand); }
-  .hero { background:linear-gradient(135deg,#eaf1fb,#fff); padding:72px 0 64px; }
-  .hero .wrap { display:grid; grid-template-columns:1.3fr 1fr; gap:40px; align-items:center; }
-  .hero h1 { font-size:40px; line-height:1.2; margin:0 0 16px; }
-  .hero p { font-size:18px; color:var(--muted); margin:0 0 24px; }
-  .hero img { width:100%; max-width:320px; justify-self:center; border-radius:28px; box-shadow:0 20px 50px rgba(30,90,168,.18); }
-  .btn { display:inline-block; background:var(--brand); color:#fff; padding:12px 22px; border-radius:10px; text-decoration:none; font-weight:600; }
-  .btn.ghost { background:#fff; color:var(--brand); border:1px solid var(--brand); margin-left:8px; }
-  section { padding:64px 0; } section.alt { background:var(--soft); }
-  h2 { font-size:28px; margin:0 0 8px; } .lead { color:var(--muted); margin:0 0 32px; }
-  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
-  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px; }
-  .card h3 { margin:0 0 6px; font-size:18px; } .card p { margin:0; color:var(--muted); font-size:15px; }
-  ol.steps { counter-reset:s; list-style:none; padding:0; margin:0; display:grid; gap:14px; }
-  ol.steps li { counter-increment:s; background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px 18px 16px 60px; position:relative; }
-  ol.steps li::before { content:counter(s); position:absolute; left:18px; top:14px; width:28px; height:28px; border-radius:50%; background:var(--brand); color:#fff; display:grid; place-items:center; font-weight:700; }
-  table { width:100%; border-collapse:collapse; background:#fff; border-radius:12px; overflow:hidden; }
-  th,td { text-align:left; padding:12px 16px; border-bottom:1px solid var(--line); font-size:15px; } th { background:#eef3fb; }
-  footer { background:#0f1a2e; color:#c9d2e3; padding:40px 0; font-size:14px; }
-  footer a { color:#fff; } footer .cols { display:flex; justify-content:space-between; gap:24px; flex-wrap:wrap; }
-  @media (max-width:760px) { .hero .wrap,.grid { grid-template-columns:1fr; } nav ul { display:none; } .hero h1 { font-size:30px; } }
-</style>
-</head>
-<body>
-<header><div class="wrap"><nav>
-  <a class="logo" href="#"><img src="icon.png" alt="BW Social Poster icon">BW Social Poster</a>
-  <ul><li><a href="#features">Features</a></li><li><a href="#how">How it works</a></li><li><a href="#tiktok">TikTok</a></li><li><a href="#about">About</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li></ul>
-</nav></div></header>
-
-<div class="hero"><div class="wrap">
-  <div>
-    <h1>Schedule and publish our company videos to every channel from one place</h1>
-    <p>BW Social Poster is a Windows desktop application built and used by Best World Interplas Co., Ltd. (Thailand). Our marketing team uses it to prepare captions and publish our own photos and videos to the company's own TikTok, Facebook Page, YouTube and LINE Official Account.</p>
-    <a class="btn" href="#how">See how it works</a><a class="btn ghost" href="privacy.html">Privacy Policy</a>
-  </div>
-  <img src="icon.png" alt="BW Social Poster app icon">
-</div></div>
-
-<section id="features"><div class="wrap">
-  <h2>Features</h2>
-  <p class="lead">Everything our team needs to keep our brands' channels active and consistent.</p>
-  <div class="grid">
-    <div class="card"><h3>One upload, many channels</h3><p>Pick a photo or video once and publish it to TikTok, Facebook Page, YouTube and LINE OA together.</p></div>
-    <div class="card"><h3>Scheduling & calendar</h3><p>Choose the exact date and time. A weekly calendar shows what each brand has posted or scheduled.</p></div>
-    <div class="card"><h3>Captions per platform</h3><p>Write a different caption for each channel, with optional AI suggestions and a live preview of the post.</p></div>
-    <div class="card"><h3>Post history</h3><p>See every post with a thumbnail, its status, and links to the published content.</p></div>
-    <div class="card"><h3>Statistics</h3><p>View views, likes, comments and reach for our own posts in one dashboard.</p></div>
-    <div class="card"><h3>Failure alerts</h3><p>If a post fails, the app shows a notification so the team can fix and retry it.</p></div>
-  </div>
-</div></section>
-
-<section id="how" class="alt"><div class="wrap">
-  <h2>How it works</h2>
-  <p class="lead">A simple flow for our marketing staff.</p>
-  <ol class="steps">
-    <li><b>Connect our accounts.</b> In Settings, staff log in to each of our company accounts using the platform's official login page (for TikTok: Login Kit).</li>
-    <li><b>Choose content.</b> Select a photo or video from the computer, then choose which of our accounts should receive it.</li>
-    <li><b>Write captions.</b> Enter a caption per platform and check the preview.</li>
-    <li><b>Confirm the post settings.</b> For TikTok, the app shows the TikTok account name, lets the user choose the privacy level and interaction settings (comments, Duet, Stitch) and disclose commercial content, then asks for explicit confirmation.</li>
-    <li><b>Publish or schedule.</b> The app publishes through the platforms' official APIs at the chosen time and shows the result in History.</li>
-  </ol>
-</div></section>
-
-<section id="tiktok"><div class="wrap">
-  <h2>TikTok integration</h2>
-  <p class="lead">How BW Social Poster uses TikTok for Developers products.</p>
-  <table>
-    <tr><th>Product / scope</th><th>What it is used for</th></tr>
-    <tr><td>Login Kit · user.info.basic</td><td>Our staff log in to our company TikTok account so the app can show which account (name and avatar) will receive the post.</td></tr>
-    <tr><td>Content Posting API · video.publish</td><td>Publish a video to our own TikTok account after the user reviews the post settings and confirms.</td></tr>
-    <tr><td>Content Posting API · video.upload</td><td>Optionally send a video to our TikTok inbox as a draft to finish editing in the TikTok app.</td></tr>
-  </table>
-  <p class="lead" style="margin-top:16px">The app never posts without the user's explicit confirmation, does not add watermarks, and only posts to accounts our company owns.</p>
-</div></section>
-
-<section id="about" class="alt"><div class="wrap">
-  <h2>About us</h2>
-  <p>Best World Interplas Co., Ltd. is a Thai manufacturer of plastic packaging films (stretch film, shrink film and plastic bags). BW Social Poster is our in-house tool for managing the social media channels of our company and our sister brands BSS Solution and BW Training.</p>
-  <p>Company website: <a href="https://bestworld.co.th">bestworld.co.th</a></p>
-</div></section>
-
-<footer><div class="wrap cols">
-  <div><b>BW Social Poster</b><br>© 2026 Best World Interplas Co., Ltd.</div>
-  <div><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="https://bestworld.co.th">Contact</a></div>
-</div></footer>
-</body>
-</html>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BW Social Poster – schedule videos to TikTok from Windows</title><meta name="description" content="A Windows app for creators and small businesses to prepare, review and schedule videos to TikTok.">
+<link rel="icon" href="favicon.ico"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap"><nav><a class="logo" href="index.html"><img src="icon.png" alt="">BW Social Poster</a><ul>
+<li><a href="index.html#features">Features</a></li><li><a href="index.html#how">How it works</a></li><li><a href="index.html#tiktok">TikTok</a></li><li><a href="index.html#help">Help</a></li>
+<li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="th.html" lang="th">ไทย</a></li></ul></nav></div></header>
+<main><div class="hero"><div class="wrap"><h1>Prepare a video once. Post it when your audience is watching.</h1>
+<p>BW Social Poster is a free Windows app for creators and small businesses. Connect your own TikTok account, review each post, and schedule it. Your video is published on time even when your computer is off.</p>
+<a class="btn" href="https://github.com/paryzpaty-rgb/social-poster-legal/releases/latest/download/BW-Social-Poster-Windows.zip">Download for Windows</a><a class="btn ghost" href="#how">See how it works</a>
+<p class="small">Windows 10 and 11 · Sign up with your email · App interface in Thai</p></div></div><section id="features"><div class="wrap"><h2>What you can do</h2><p class="lead">Everything you need to keep a regular posting schedule.</p><div class="list"><div><h3>Schedule to the minute</h3><p>Pick a date and time. Scheduled TikTok videos are held securely online and published for you.</p></div><div><h3>Review before every post</h3><p>See the account, caption, audience and interaction settings, then confirm. Nothing goes to TikTok without your approval.</p></div><div><h3>Several accounts</h3><p>Connect up to 5 of your own TikTok accounts and choose where each video goes.</p></div><div><h3>Calendar and history</h3><p>See what is planned, what was published and what needs attention.</p></div><div><h3>Caption suggestions</h3><p>Optional AI suggestions using your own Google Gemini key. You can edit everything.</p></div><div><h3>Other channels</h3><p>Facebook Pages, YouTube and LINE Official Account are available if you have your own developer credentials for them.</p></div></div></div></section><section id="how"><div class="wrap"><h2>How it works</h2><p class="lead">From download to a scheduled post.</p><ol class="steps"><li><b>Install.</b> Download the ZIP file, extract the whole folder, and open <code>SocialPoster.exe</code>. The app is not code-signed yet, so Windows may show a warning the first time. Download it only from this website.</li><li><b>Sign up.</b> Enter your email in the app and type the code we send you. There is no password to remember.</li><li><b>Connect TikTok.</b> Log in on TikTok's own website and approve access. We never see your TikTok password.</li><li><b>Choose a video and write a caption.</b> The video stays on your computer until you confirm.</li><li><b>Confirm the TikTok settings.</b> Choose who can view the video, whether to allow comments, Duet and Stitch, and whether it is commercial content. No audience is selected for you.</li><li><b>Post now or schedule.</b> Processing on TikTok can take a few minutes. You can change or cancel a scheduled post before it starts.</li></ol></div></section><section id="tiktok"><div class="wrap"><h2>How we use TikTok</h2><p class="lead">We ask only for the access needed to post for you.</p><div class="scroll"><table><tr><th>TikTok product and scope</th><th>Why we need it</th></tr><tr><td>Login Kit · <code>user.info.basic</code></td><td>To connect the account you choose and show which account you are posting to.</td></tr><tr><td>Content Posting API · <code>video.publish</code></td><td>To read your posting options and publish the videos you confirm, with the settings you select.</td></tr></table></div><p>We do not add watermarks or promotional text, and we do not read your messages, followers or analytics.</p><p class="note"><b>Current status:</b> Until TikTok approves our app, only approved test accounts can connect to TikTok. You can still sign up and use the rest of the app.</p></div></section><section id="help"><div class="wrap"><h2>Help and contact</h2><p class="lead">We answer questions from every user.</p><div class="list"><div><h3>What does it cost?</h3><p>The app is free. Each member can have up to 10 TikTok posts waiting at a time.</p></div><div><h3>Disconnect TikTok</h3><p>In Settings, remove the TikTok account. This revokes our access and cancels its scheduled posts. You can also remove the app in TikTok's own settings.</p></div><div><h3>Delete your account</h3><p>In Settings, choose to delete your account and all data. It takes effect immediately.</p></div><div><h3>Contact us</h3><p>Email <a href="mailto:paryzpaty@gmail.com">paryzpaty@gmail.com</a>. BW Social Poster is made by <a href='https://bestworld.co.th'>Best World Interplas Co., Ltd.</a>, Thailand.</p></div></div></div></section></main>
+<footer><div class="wrap"><div><b>BW Social Poster</b><br>© 2026 Best World Interplas Co., Ltd.</div>
+<div><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:paryzpaty@gmail.com">paryzpaty@gmail.com</a></div></div></footer></body></html>
